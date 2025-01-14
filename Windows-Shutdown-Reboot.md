@@ -1,6 +1,6 @@
 **Command:**
 
-`#Shuts down the computer immediately:`
+**`#Shuts down the computer immediately:`**
 
 shutdown -s
 
@@ -12,11 +12,11 @@ shutdown -s /t <seconds>
 
 shutdown -s /p
 
-`Reboots the computer immediately:`
+**`Reboots the computer immediately:`**
 
 shutdown -s /r /t 0
 
-`Displays help at the command prompt:`
+**`Displays help at the command prompt:`**
 
 shutdown /d: 
 
