@@ -4,11 +4,11 @@
 
 shutdown -s
 
-`#Shuts down the computer after the specified number of seconds:`
+**`#Shuts down the computer after the specified number of seconds:`**
 
 shutdown -s /t <seconds>
 
-`Shuts down the computer immediately without warning:`
+**`Shuts down the computer immediately without warning:`**
 
 shutdown -s /p
 
