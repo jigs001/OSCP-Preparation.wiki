@@ -10,8 +10,9 @@ Get Windows Version:
 
 **PowerShell:**
 
-**Command:** `[System.Environment]::OSVersion.Version`
+**Command:** `Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version, ServicePackMajorVersion, OSArchitecture`
 
 **Sample Output:**
 
-![image](https://github.com/user-attachments/assets/1fa98deb-06e4-4c5f-b492-a1908c809d89)
+![image](https://github.com/user-attachments/assets/245a5bbb-6f95-47cd-9d26-359510bf5ac8)
+
