@@ -18,8 +18,7 @@ cat /etc/iptables/rules.v4
 ### Get scheduled tasks:
 ls -lah /etc/cron*
 
-
-
-
-
+### Get running processes:
 ss -anp
+ps aux
+netstat -pant
