@@ -71,3 +71,6 @@ strings <file_name>
 
 ### Inspecting Service Footprints
 watch -n 1 "ps aux | grep pass"
+
+### Network Packet Capture:
+sudo tcpdump -i <interface_name> -A | grep "pass"
