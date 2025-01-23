@@ -2,6 +2,19 @@
 
 ### Get host info:
 hostname
+unix-privesc-check
+
+### Get Linux environment variables:
+env
+
+echo $PATH
+
+### Get Linux version:
+cat /etc/issue
+
+cat /etc/os-release
+
+uname -a
 
 ### Get installed application list:
 dpkg -l
@@ -9,15 +22,26 @@ dpkg -l
 ### Get mounted drives:
 cat /etc/fstab
 
+lsblk
+
+### Get loaded kernel modules:
+lsmod
+/sbin/modinfo <module_name>
+
+### Find SUID-marked binaries:
+find / -perm -u=s -type f 2>/dev/null
+
 ### Get user info:
 id
 
 whoami
 
 ### Get network interface info:
-ip -a
+ip a
 
 ifconfig
+
+routel
 
 ### Get firewall info: 
 ls -lah /etc/iptables/rules.*
@@ -38,3 +62,7 @@ netstat -pant
 ### Find writable file(s):
 find / -writable -type d 2>/dev/null
 
+### Get file contents:
+cat <file_name>
+
+strings <file_name>
