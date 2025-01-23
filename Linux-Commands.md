@@ -34,6 +34,8 @@ find / -perm -u=s -type f 2>/dev/null
 ### Get user info:
 id
 
+sudo -l
+
 whoami
 
 ### Get network interface info:
