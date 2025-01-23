@@ -68,3 +68,6 @@ find / -writable -type d 2>/dev/null
 cat <file_name>
 
 strings <file_name>
+
+### Inspecting Service Footprints
+watch -n 1 "ps aux | grep pass"
