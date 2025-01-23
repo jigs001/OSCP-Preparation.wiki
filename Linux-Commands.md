@@ -1,12 +1,25 @@
 # Host Enumeration:
 
-***
+### Get host info:
 hostname
 
+### Get user info:
 id
-
 whoami
 
+### Get network interface info:
 ip -a
+ifconfig
 
-ipconfig -a
+### Get firewall info: 
+ls -lah /etc/iptables/rules.*
+cat /etc/iptables/rules.v4
+
+### Get scheduled tasks:
+ls -lah /etc/cron*
+
+
+
+
+
+ss -anp
