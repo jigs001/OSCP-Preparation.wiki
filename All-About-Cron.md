@@ -8,3 +8,4 @@ grep "CRON" /var/log/syslog
 
 ![image](https://github.com/user-attachments/assets/8fe742a6-0859-45bd-9b29-a011439dd242)
 
+![image](https://github.com/user-attachments/assets/64439f4b-d3cd-44aa-9cff-efceb8762703)
