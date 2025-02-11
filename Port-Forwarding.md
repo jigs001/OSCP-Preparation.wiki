@@ -11,3 +11,5 @@ socat -ddd TCP-LISTEN:2345,fork TCP:<REMOTE_HOST_IP>:<PORT_NUMBER>
 ### After:
 
 ![image](https://github.com/user-attachments/assets/5063e0cd-2112-4f04-bf65-16081582fb2f)
+
+### [rinetd](https://installati.one/install-rinetd-kalilinux/)
