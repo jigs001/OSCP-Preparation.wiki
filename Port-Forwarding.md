@@ -1,4 +1,4 @@
-### SoCat
+### [socat](https://www.kali.org/tools/socat/)
 
 socat -ddd TCP-LISTEN:2345,fork TCP:<REMOTE_HOST_IP>:<PORT_NUMBER>
 
