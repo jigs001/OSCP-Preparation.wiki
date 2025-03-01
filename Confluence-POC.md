@@ -45,9 +45,9 @@ Enumerate the confluence installation directory and find any configuration file 
     <property name="hibernate.c3p0.validate">true</property>
     <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
     <property name="hibernate.connection.isolation">2</property>
-###     <property name="hibernate.connection.password">D@t4basePassw0rd!</property>
-###     <property name="hibernate.connection.url">jdbc:postgresql://10.4.126.215:5432/confluence</property>
-###     <property name="hibernate.connection.username">postgres</property>
+    <property name="hibernate.connection.password">D@t4basePassw0rd!</property>
+    <property name="hibernate.connection.url">jdbc:postgresql://10.4.126.215:5432/confluence</property>
+    <property name="hibernate.connection.username">postgres</property>
     <property name="hibernate.database.lower_non_ascii_supported">true</property>
     <property name="hibernate.dialect">com.atlassian.confluence.impl.hibernate.dialect.PostgreSQLDialect</property>
     <property name="hibernate.setup">true</property>
