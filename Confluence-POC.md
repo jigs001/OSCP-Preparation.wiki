@@ -62,3 +62,9 @@ Enumerate the confluence installation directory and find any configuration file 
 `
 
 From the output above, there are stored psql credentials. This can be used for psql connection from our Kali machine.
+
+<-----SNIPPET----->
+###     <property name="hibernate.connection.password">D@t4basePassw0rd!</property>
+###     <property name="hibernate.connection.url">jdbc:postgresql://10.4.126.215:5432/confluence</property>
+###     <property name="hibernate.connection.username">postgres</property>
+<-----SNIPPET----->
