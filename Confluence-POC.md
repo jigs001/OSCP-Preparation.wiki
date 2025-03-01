@@ -265,4 +265,74 @@ Test if these credentials can be used for SSH.
 
 Setup a socat connection for SSH via 2222 and port forward to psql server on port 22:
 
+Test SSH connection from confluence server to psql server -> Success:
+
+`confluence@confluence01:/opt/atlassian/confluence/bin$ curl -v 10.4.126.215:22      
+<t/atlassian/confluence/bin$ curl -v 10.4.126.215:22   
+*   Trying 10.4.126.215:22...
+* TCP_NODELAY set
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Connected to 10.4.126.215 (10.4.126.215) port 22 (#0)
+> GET / HTTP/1.1
+> Host: 10.4.126.215:22
+> User-Agent: curl/7.68.0
+> Accept: */*
+> 
+* Received HTTP/0.9 when not allowed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+* Closing connection 0
+curl: (1) Received HTTP/0.9 when not allowed
+`
+
+Test SSH connection to the new port 2222 from Kali to confluence -> Success:
+
+`┌──(jigs㉿kali)-[~/PEN-200]
+└─$ curl -v 192.168.126.63:2222
+*   Trying 192.168.126.63:2222...
+* Connected to 192.168.126.63 (192.168.126.63) port 2222
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: 192.168.126.63:2222
+> User-Agent: curl/8.11.1
+> Accept: */*
+> 
+* Request completely sent off
+* Received HTTP/0.9 when not allowed
+* closing connection #0
+curl: (1) Received HTTP/0.9 when not allowed
+`
+
+SSH to using the database_admin credentials -> Success:
+
+`┌──(jigs㉿kali)-[~/PEN-200]`
+`└─$ ssh database_admin@192.168.126.63 -p 2222`
+`The authenticity of host '[192.168.126.63]:2222 ([192.168.126.63]:2222)' can't be established.`
+`ED25519 key fingerprint is SHA256:oPdvAJ7Txfp9xOUIqtVL/5lFO+4RY5XiHvVrZuisbfg.`
+`This key is not known by any other names.`
+`Are you sure you want to continue connecting (yes/no/[fingerprint])? yes`
+`Warning: Permanently added '[192.168.126.63]:2222' (ED25519) to the list of known hosts.`
+`database_admin@192.168.126.63's password: `
+`Welcome to Ubuntu 20.04.5 LTS (GNU/Linux 5.4.0-125-generic x86_64)`
+
+ `* Documentation:  https://help.ubuntu.com`
+ `* Management:     https://landscape.canonical.com`
+ `* Support:        https://ubuntu.com/advantage`
+
+  `System information as of Sat 01 Mar 2025 06:03:29 PM UTC`
+
+  `System load:  0.0               Processes:               234`
+  `Usage of /:   80.5% of 6.79GB   Users logged in:         0`
+  `Memory usage: 15%               IPv4 address for ens192: 10.4.126.215`
+  `Swap usage:   0%                IPv4 address for ens224: 172.16.126.254`
+
+
+`0 updates can be applied immediately.`
+
+
+`The list of available updates is more than a week old.`
+`To check for new updates run: sudo apt update`
+
+`Last login: Thu Feb 16 21:49:42 2023 from 10.4.50.63`
 
